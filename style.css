@@ -1,0 +1,19 @@
+/* TechTreasure Blog: cyberpunk neon theme */
+body {
+  background: #0b0b1a;
+  color: #d6d6f5;
+  font-family: "Courier New", monospace;
+  max-width: 760px;
+  margin: 30px auto;
+  line-height: 1.6;
+}
+h1 { color: #ff2e97; text-shadow: 0 0 12px #ff2e97; }
+h2 { color: #00f0ff; font-size: 19px; }
+.tag { color: #f9f871; }
+section {
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 10px #00f0ff55;
+  padding: 6px 20px;
+  margin-bottom: 22px;
+}
+a { color: #f9f871; }
